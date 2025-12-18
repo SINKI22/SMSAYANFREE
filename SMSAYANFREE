@@ -1,7 +1,7 @@
 {
     "app_status": {
-        "maintenance": true,
-        "message": "You can subscribe paid by contacting us",
+        "maintenance": false,
+        "message": "Sinki Cheat Stop",
         "telegram": "https://t.me/Group_Sinki"
     }
 }
